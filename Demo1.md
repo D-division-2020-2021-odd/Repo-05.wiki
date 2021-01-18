@@ -4,13 +4,8 @@
 
 ### Working
 
-Arduino gives Code to the shapes. And shapes will automatically draw a rangoli. Machine will use rangoli powder for drawing shapes. Battery will power to the machine in the absence of current.
-
-
-
-Components
-Arduino UNO
-Dc Motor 12V
-Battery Conector
-12V Battery
-4.5 rechargeable battery
+Arduino gives Code to the shapes. And shapes will automatically draw a rangoli. Machine will use rangoli powder for drawing shapes. Battery will power to the machine in the absence of current. 
+### Components. 
+*  Arduino. UNO
+* DC motor
+* 12V battery
