@@ -24,7 +24,7 @@
 
 |Observation and  from list survey  |Requirement|
 |---|---|
-|Size of the Bot |2to3feet|
+|Size of the Bot |8-9 inches|
 |Cost of Price around |4000|
 |No. Of the colour| 4|
 |Automatic or Manual | Automatic|
