@@ -4,7 +4,7 @@
 ### Need Statement
 ### Question and answer
 
-|Question such as |     answer   |objective\function/constant.|
+|Question such as |     answer   |objective\function/constraint.|
 |---|---|---|
 |Automatic or Manual | Automatic| O|
 |Size| 3to4 | C|
