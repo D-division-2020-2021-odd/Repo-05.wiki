@@ -16,7 +16,7 @@
 |Machine was moveable or constant| Moveable| F|
 |Drawing design or normal  |Normal |F|
 |Stock sensor |Yes| F|
-|Charging sensor| Yes| F|
+|D C motor| Yes| c|
 
 |Observation and  from list survey  |Requirement|
 |---|---|
