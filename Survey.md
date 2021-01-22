@@ -7,7 +7,7 @@
 |Question such as |     answer   |objective\function/constraint.|
 |---|---|---|
 |Automatic or Manual | Automatic| O|
-|Size| 3to4 | C|
+|Size| 8-9 inches | C|
 |Budget | 4000to 5000| C|
 |Weight |2kg |C|
 |Rangoli colour mono or Poly| Poly  |O|
@@ -16,10 +16,10 @@
 |Machine was moveable or constant| Moveable| F|
 |Drawing design or normal  |Normal |F|
 |Stock sensor |Yes| F|
-|D C motor| Yes| o|
-|arduino|yes|o|
+|D C motor| Yes| O|
+|arduino|yes|O|
 |bluetooth|yes|F|
-|H-bridge|yes|o|
+|H-bridge|yes|O|
 
 
 |Observation and  from list survey  |Requirement|
