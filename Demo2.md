@@ -25,8 +25,7 @@ In this product I will show you how design and a Bluetooth control robert using 
 
 ### Working :
 
-Bluetooth controler car is controlled by using laptop insted of any other method like Android mobile phone etc. Here only need to touch in laptop to controlled car in forward, backwards and left, right in the direction so her only a using laptop or any other gestures. 
-
+Bluetooth controler car is controlled by using laptop insted of any other method like Android mobile phone etc. Here only we need to touch the sensors in laptop to control car in the direction forward, backwards left and right in the direction.
 
 
 
