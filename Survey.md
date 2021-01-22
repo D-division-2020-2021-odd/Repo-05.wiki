@@ -16,7 +16,11 @@
 |Machine was moveable or constant| Moveable| F|
 |Drawing design or normal  |Normal |F|
 |Stock sensor |Yes| F|
-|D C motor| Yes| c|
+|D C motor| Yes| o|
+|arduino|yes|o|
+|bluetooth|yes|F|
+|H-bridge|yes|o|
+
 
 |Observation and  from list survey  |Requirement|
 |---|---|
