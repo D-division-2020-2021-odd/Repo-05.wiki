@@ -5,7 +5,7 @@
 |Spark fun Dual H Bridge Motor driver L298 |1|
 |UT source Electronic parts| 1|
 |Arduino UNO |1|
-|9V Battery 1|
+|9V Battery| 1|
 |Rechargeable battery 3.7v| 2|
 |HC-05 Bluetooth Module |2 |
 
