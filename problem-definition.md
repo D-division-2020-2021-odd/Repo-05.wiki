@@ -63,14 +63,13 @@ problem definition version 1.2:-
 ### 1.5 Establish Functions
 |sl.no|Functions|
 |---|---|
-|01|It should be able to sense the colour.|
-|02|It should check the availability of the colour in the holder.|
-|03|It should be able to indicate whether the machine is on or off.|
-|04|It should be able to indicate the initiation of the process of drawing the rangoli design.|
-|05|It should indicate the process completion.|
+|01|It should check the availability of the rangoli in the holder.|
+|02|It should be able to indicate whether the machine is on.|
+|03|It should be able to indicate the initiation of the process of drawing the rangoli design.|
+|04|It should indicate the process completion.|
 
-problem definition version 1,3:-
-The rangoli should be able to sense the colour and check the availability of the colour in the holder.It should be able to draw the design in the given space itself.It should indicate whether the machine is on or off.It should even be able to indicate the initiation of the process of drawing the rangoli design and to indicate the process completion.
+problem definition version 1.3:-
+The rangoli should be able to sense the check the availability of the colour in the holder.It should be able to draw the design in the given space itself.It should indicate whether the machine is on.It should even be able to indicate the initiation of the process of drawing the rangoli design and to indicate the process completion.
 
 
 
