@@ -22,7 +22,6 @@
 |---|---|
 |Size of the Bot |it should be light weight and portable|
 |Cost of Price around |the cost should be within the budget|
-|No. Of colours| atleast 4 colours can be used|
 |Automatic or Manual | the machine should be automatic|
 |Weight of the machine |It should be around 2 kgs|
 
