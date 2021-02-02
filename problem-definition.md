@@ -13,7 +13,7 @@
 |What should be the maximum weight of the machine? |2kg |C|
 |Is the rangoli colour mono or poly?| Mono |O|
 |What will be the battery backup? |4hrs |C|
-|Is the machine is portable or no?| portable| O|
+|Is the machine portable or no?| portable| O|
 | What are the other features expected?|It should have an indicator to indicate all the process. |F|
 
 
