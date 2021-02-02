@@ -14,6 +14,7 @@
 |Is the rangoli colour mono or poly?| Mono |O|
 |What will be the battery backup? |4hrs |C|
 |Is the machine is portable or no?| portable| F|
+| What are the other features expected?| |It should have an indicator to indicate all the process. |F|
 
 
 ### 1.2 basic survey and requirements
@@ -38,7 +39,8 @@ step1: Prepare a list of design objectives
 |04|machine should be portable.|
 
 problem definition version 1.1:-
-Design a automatic rangoli drawing machine which is able to draw designs accurately,it should be portable and user friendly.
+The machine should be automatic .It should be light weight and user friendly .The machine should be portable.
+
 
 
 
@@ -48,10 +50,12 @@ Design a automatic rangoli drawing machine which is able to draw designs accurat
 |---|---|
 |01|It should have a battery backup of 4 hrs.|
 |02|The cost of the machine should be rs4000.|
-|03|The machine should make 1 design at a time.|
+|03|Weight of the machine should be around 2 kgs.|
+|04|Size of the machine should be 8 to 9 inches.|
+
  
 problem definition version 1.2:-
- The rangoli drawing machine should be have a battery backup of 4 hrs. The budget of the project should be within rs4000. It should design 1 rangoli at a time.
+ The rangoli drawing machine should be have a battery backup of 4 hrs. The budget of the project should be within Rs4000\-.Weight of the machine should be around 2 kgs.Size of the machine should be around 8 to 9 inches.
 
 
 ### 1.5 Establish Functions
