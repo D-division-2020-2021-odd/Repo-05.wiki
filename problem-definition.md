@@ -7,20 +7,14 @@
 
 |Question such as |     answer   |objective\function/constraint.|
 |---|---|---|
-|Automatic or Manual | Automatic| O|
-|Size| 8-9 inches | C|
-|Budget | Rs4000-5000| C|
-|Weight |2kg |C|
-|Rangoli colour mono or Poly| Poly  |O|
-|Time limit  |3months |C|
-|Battery backup |4hrs |C|
-|Machine is portable or no| portable| F|
-|Drawing design or normal  |Normal |F|
-|Stock sensor |Yes| F|
-|D C motor| Yes| O|
-|arduino|yes|O|
-|bluetooth|yes|F|
-|H-bridge|yes|O|
+|Should the machine be automatic or manual? | Automatic| O|
+|What should be the size of the machine?| 8-9 inches | C|
+|How much can the machine cost? | Rs4000-5000| C|
+|What should be the maximum weight of the machine? |2kg |C|
+|Is the rangoli colour mono or poly?| Mono |O|
+|What will be the battery backup? |4hrs |C|
+|Is the machine is portable or no?| portable| F|
+
 
 ### 1.2 basic survey and requirements
 |Observation and  from list survey  |Requirement|
