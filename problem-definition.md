@@ -14,7 +14,7 @@
 |Is the rangoli colour mono or poly?| Mono |O|
 |What will be the battery backup? |4hrs |C|
 |Is the machine is portable or no?| portable| F|
-| What are the other features expected?| |It should have an indicator to indicate all the process. |F|
+| What are the other features expected?|It should have an indicator to indicate all the process. |F|
 
 
 ### 1.2 basic survey and requirements
