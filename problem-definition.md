@@ -64,9 +64,11 @@ problem definition version 1.2:-
 |02|It should be able to indicate whether the machine is on.|
 |03|It should be able to indicate the initiation of the process of drawing the rangoli design.|
 |04|It should indicate the process completion.|
+|05|It should be able to detect the direction in which the rangoli bot will move.|
+
 
 problem definition version 1.3:-
-The rangoli should be able to sense the check the availability of the colour in the holder.It should be able to draw the design in the given space itself.It should indicate whether the machine is on.It should even be able to indicate the initiation of the process of drawing the rangoli design and to indicate the process completion.
+The rangoli should be able to sense the check the availability of the colour in the holder.It should be able to draw the design in the given space itself.It should indicate whether the machine is on.It should even be able to indicate the initiation of the process of drawing the rangoli design and to indicate the process completion.It should be able to detect the direction in which the rangoli will move.
 
 
 
