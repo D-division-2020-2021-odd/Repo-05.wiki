@@ -58,12 +58,12 @@
 |---|---|---|---|---|---|
 |SAFETY| 8| ++| DATUM |-| +|
 |EASE OF USE| 7 |-| DATUM| -|-|
-|PORTABILITY| 9| _|DATUM| _|+|
-|USE OF STANDARD PARTS| 5| _|DATUM |+| 
-|COST| 7| +| DATUM| _ |_|
+|PORTABILITY| 9| -|DATUM| -|+|
+|USE OF STANDARD PARTS| 5| -|DATUM |+| 
+|COST| 7| +| DATUM| - |-|
 |+SCORE | |23| DATUM| 5 | |
-|_SCORE| |21| | 31| |
-|TOTAL| | _2| | _26| |
+|-SCORE| |21| | 31| |
+|TOTAL| | -2| | -26| 
 
   
 
