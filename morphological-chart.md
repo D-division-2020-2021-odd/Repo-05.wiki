@@ -9,3 +9,4 @@ OBJECTS USED
 ## CONCEPTUAL DESIGN
 
 CONCEPT 1
+![](blob:https://web.whatsapp.com/33955bdd-14ec-45c3-8cff-b9a88145edce)
