@@ -7,6 +7,7 @@
 |OBJECTS USED|![](https://n1.sdlcdn.com/imgs/i/7/a/230X258_sharpened/Rangoli-Stencil-Rangoli-Making-tools-SDL482455036-1-af51c.jpeg)|![](https://cdn.shopify.com/s/files/1/0311/1105/products/S4Robot_1800_1200x1200.jpg?v=1593713983)|![](https://i.pinimg.com/564x/0c/90/20/0c90200a3ffc4690b1f29b5270026b0b.jpg)|![](https://3.imimg.com/data3/SC/IP/MY-3772276/rangoli-pen-3-in-1-250x250-250x250.jpg)|
 ## CONCEPTUAL DESIGN
 
+
 CONCEPT 1
 
 
@@ -15,3 +16,13 @@ CONCEPT 1
 
 
 ![](https://github.com/D-division-2020-2021-odd/Repo-05/blob/main/WhatsApp%20Image%202021-02-19%20at%209.34.59%20PM.jpeg?raw=true)
+
+
+## CONCEPT 2
+
+
+
+
+
+
+
