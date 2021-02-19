@@ -3,7 +3,7 @@
 |---|---|---|---|---|
 |BOTTLE SENSOR|![](https://5.imimg.com/data5/QM/IE/MY-54265201/ultrasonic-sensor-500x500.jpg)
 GRIPPING BOTTLE
-RANGOLI SENSOR
+|RANGOLI SENSOR|![](https://5.imimg.com/data5/JF/HG/MY-1381785/banner-radar-sensors-500x500.jpg)|![](https://www.electronicsforu.com/wp-contents/uploads/2019/08/Inside-the-quartz-piezoelectric-sensor.png)|
 OBJECTS USED
 
 ## CONCEPTUAL DESIGN
