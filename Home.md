@@ -1,6 +1,3 @@
-# pertinent information
-
-
 ## purpose of the project
 * this robot is  used to make a rangoli using arduino.
 * it will make simple yet attractive shapes on the floor.
